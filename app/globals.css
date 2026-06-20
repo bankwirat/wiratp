@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f5f6f7;
+  --foreground: #1e293b;
+  --card: #ffffff;
+  --border: #d9d9d9;
+  --accent-primary: #1e293b;
+
+  --radius-lg: 24px;
+  --radius: 20px;
+  --radius-sm: 12px;
+}
+
+/* Horizon Dark theme configuration variables */
+.dark {
+  --background: #1a1d21;
+  --foreground: #f5f6f7;
+  --card: #2d3139;
+  --border: #3a3f4a;
+  --accent-primary: #f5f6f7;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-accent-primary: var(--accent-primary);
+
+  --radius-lg: var(--radius-lg);
+  --radius-md: var(--radius);
+  --radius-sm: var(--radius-sm);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Transition timings for modern premium feel */
+.tile-transition {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
 }
