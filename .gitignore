@@ -9,3 +9,6 @@ drizzle/
 drizzle.config.ts
 vitest.config.ts
 tests/
+temp-home/
+temp-config/
+temp-scaffold/
