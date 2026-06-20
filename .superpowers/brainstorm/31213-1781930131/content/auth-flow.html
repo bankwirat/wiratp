@@ -1,0 +1,74 @@
+<h2>Section 3: Custom JWT Auth Flow</h2>
+<p class="subtitle">A secure, lightweight cookie-based JWT session flow with roles.</p>
+
+<div class="mockup">
+  <div class="mockup-header" style="background: #ebf5fe; color: #0a6ed1;">Auth Flow Diagram</div>
+  <div class="mockup-body" style="padding: 20px; font-size: 13px; line-height: 1.6;">
+    <div style="display: flex; justify-content: space-between; align-items: center; text-align: center; margin-bottom: 20px;">
+      <div style="flex: 1; background: #ffffff; border: 1px solid #d9d9d9; padding: 10px; border-radius: 4px;">
+        <strong>1. Client Action</strong><br/>Click "Showcase" Tile
+      </div>
+      <div style="padding: 0 10px; color: #6a6d70;">➡️</div>
+      <div style="flex: 1; background: #ffffff; border: 1px solid #d9d9d9; padding: 10px; border-radius: 4px;">
+        <strong>2. Auth Check</strong><br/>Query /api/auth/me
+      </div>
+      <div style="padding: 0 10px; color: #6a6d70;">➡️</div>
+      <div style="flex: 1; background: #ffffff; border: 1px solid #0a6ed1; padding: 10px; border-radius: 4px; color: #0a6ed1;">
+        <strong>3. Dialogue</strong><br/>Show Login/Signup Dialog
+      </div>
+      <div style="padding: 0 10px; color: #6a6d70;">➡️</div>
+      <div style="flex: 1; background: #ffffff; border: 1px solid #d9d9d9; padding: 10px; border-radius: 4px;">
+        <strong>4. Cookie Set</strong><br/>HttpOnly Cookie
+      </div>
+    </div>
+
+    <strong>🔑 API Action Handlers:</strong>
+    <ul>
+      <li><code>POST /api/auth/register</code>: Validates fields. If role is <code>admin</code>, verifies the registration passcode against <code>process.env.ADMIN_PASSCODE</code>. Hashes password with <code>bcryptjs</code>, inserts user, signs JWT with <code>jose</code>, and sets it in cookie.</li>
+      <li><code>POST /api/auth/login</code>: Validates credentials, verifies hash, signs JWT, and sets cookie.</li>
+      <li><code>POST /api/auth/logout</code>: Clears the session cookie.</li>
+      <li><code>GET /api/auth/me</code>: Reads cookie, returns current user data <code>{ name, username, role }</code>.</li>
+    </ul>
+
+    <strong>🔒 Route Security:</strong>
+    <ul>
+      <li>Admin write actions (<code>POST/PUT/DELETE /api/projects</code>) will check the JWT role and throw 403 if it is not <code>admin</code>.</li>
+      <li>Users with the <code>viewer</code> role can register and log in to view the app showcase, but they won't see or have access to administrative management forms.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="mockup" style="margin-top: 20px;">
+  <div class="mockup-header">Auth Modal Wireframe Preview</div>
+  <div class="mockup-body" style="background: rgba(0,0,0,0.4); padding: 40px; display: flex; justify-content: center; align-items: center;">
+    
+    <!-- Modal -->
+    <div style="background: #ffffff; border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.2); width: 320px; overflow: hidden; font-family: inherit;">
+      <div style="background: #f5f6f7; padding: 12px 16px; border-bottom: 1px solid #d9d9d9; display: flex; justify-content: space-between; align-items: center;">
+        <strong style="color: #32363a;">Access App Showcase</strong>
+        <span style="color: #6a6d70; cursor: pointer;">✕</span>
+      </div>
+      
+      <!-- Tabs -->
+      <div style="display: flex; border-bottom: 1px solid #d9d9d9; font-size: 13px;">
+        <div style="flex: 1; text-align: center; padding: 10px; border-bottom: 2px solid #0a6ed1; color: #0a6ed1; font-weight: bold; cursor: pointer;">Login</div>
+        <div style="flex: 1; text-align: center; padding: 10px; color: #6a6d70; cursor: pointer;">Register</div>
+      </div>
+      
+      <!-- Form Content -->
+      <div style="padding: 16px; display: flex; flex-direction: column; gap: 12px;">
+        <div>
+          <label style="display: block; font-size: 11px; color: #6a6d70; margin-bottom: 4px;">Username</label>
+          <input type="text" placeholder="Enter username" style="width: 100%; padding: 6px 8px; border: 1px solid #d9d9d9; border-radius: 4px; font-size: 13px;" />
+        </div>
+        <div>
+          <label style="display: block; font-size: 11px; color: #6a6d70; margin-bottom: 4px;">Password</label>
+          <input type="password" placeholder="Enter password" style="width: 100%; padding: 6px 8px; border: 1px solid #d9d9d9; border-radius: 4px; font-size: 13px;" />
+        </div>
+        
+        <button style="background: #0a6ed1; color: #ffffff; border: none; padding: 8px; border-radius: 4px; font-weight: bold; cursor: pointer; font-size: 13px; margin-top: 6px;">Sign In</button>
+      </div>
+    </div>
+
+  </div>
+</div>

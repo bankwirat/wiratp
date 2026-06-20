@@ -1,0 +1,118 @@
+<h2>Section 2: Data Model & SQLite Schema (Drizzle ORM)</h2>
+<p class="subtitle">Here is the proposed SQLite database schema structure using Drizzle ORM.</p>
+
+<div class="split">
+  <!-- Table: Users -->
+  <div class="mockup">
+    <div class="mockup-header" style="background: #ebf5fe; color: #0a6ed1;">Table: Users (users)</div>
+    <div class="mockup-body" style="padding: 16px;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr style="border-bottom: 2px solid #d9d9d9; text-align: left;">
+            <th style="padding: 6px 0;">Field</th>
+            <th style="padding: 6px 0;">Type</th>
+            <th style="padding: 6px 0;">Constraints</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">id</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #0a6ed1; font-weight: 500;">Primary Key</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">name</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #e9730c;">Not Null</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">username</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #bb0000; font-weight: 500;">Unique, Not Null</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">passwordHash</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #e9730c;">Not Null</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">role</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #107e3e;">Default 'viewer' ('admin'|'viewer')</td>
+          </tr>
+          <tr>
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">createdAt</td>
+            <td style="padding: 8px 0; color: #6a6d70;">integer</td>
+            <td style="padding: 8px 0;">Timestamp (ms)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Table: Projects -->
+  <div class="mockup">
+    <div class="mockup-header" style="background: #e8f5f1; color: #00a982;">Table: Projects (projects)</div>
+    <div class="mockup-body" style="padding: 16px;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+        <thead>
+          <tr style="border-bottom: 2px solid #d9d9d9; text-align: left;">
+            <th style="padding: 6px 0;">Field</th>
+            <th style="padding: 6px 0;">Type</th>
+            <th style="padding: 6px 0;">Constraints</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">id</td>
+            <td style="padding: 8px 0; color: #6a6d70;">integer</td>
+            <td style="padding: 8px 0; color: #0a6ed1; font-weight: 500;">Primary Key, Auto-increment</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">title</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #e9730c;">Not Null</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">description</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #e9730c;">Not Null</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">url</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #6a6d70;">Optional</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">screenshot</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0; color: #6a6d70;">Optional</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">tags</td>
+            <td style="padding: 8px 0; color: #6a6d70;">text</td>
+            <td style="padding: 8px 0;">Comma-separated list (e.g. Next.js,Tailwind)</td>
+          </tr>
+          <tr style="border-bottom: 1px solid #e5e5e5;">
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">sortOrder</td>
+            <td style="padding: 8px 0; color: #6a6d70;">integer</td>
+            <td style="padding: 8px 0;">Default 0 (Used for listing order)</td>
+          </tr>
+          <tr>
+            <td style="padding: 8px 0; font-family: monospace; font-weight: bold;">createdAt</td>
+            <td style="padding: 8px 0; color: #6a6d70;">integer</td>
+            <td style="padding: 8px 0;">Timestamp (ms)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top: 24px; padding: 12px; background: #fff8e1; border: 1px solid #ffe082; border-radius: 4px; font-size: 13px;">
+  <strong>💡 Drizzle Schema Definition Details:</strong>
+  <ul>
+    <li>The database will run locally via SQLite using a single file (e.g. <code>sqlite.db</code>).</li>
+    <li>We will configure <strong>drizzle-kit</strong> for automated migration generation and db push.</li>
+  </ul>
+</div>

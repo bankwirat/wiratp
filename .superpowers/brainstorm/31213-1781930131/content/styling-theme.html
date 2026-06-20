@@ -1,0 +1,88 @@
+<h2>Section 4: Hybrid Fiori CSS Design & Tile UI Mockup</h2>
+<p class="subtitle">Mockup of the Fiori Launchpad Generic Tiles with custom accents and dark-mode swatches.</p>
+
+<div class="split">
+  <!-- Interactive Tile Mockups -->
+  <div class="mockup">
+    <div class="mockup-header" style="background: #ebf5fe; color: #0a6ed1;">Launchpad Tiles UI (Shadcn + Tailwind)</div>
+    <div class="mockup-body" style="padding: 20px; background: #f5f6f7; display: flex; flex-wrap: wrap; gap: 16px;">
+      
+      <!-- Public Tile -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #d9d9d9; border-radius: 6px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: all 0.2s;" 
+           onmouseover="this.style.borderColor='#0a6ed1'; this.style.boxShadow='0 4px 12px rgba(10,110,209,0.1)';" 
+           onmouseout="this.style.borderColor='#d9d9d9'; this.style.boxShadow='none';">
+        <div style="width: 36px; height: 36px; background: #ebf5fe; border-radius: 4px; display: grid; place-items: center; color: #0a6ed1; font-size: 18px;">ℹ️</div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #32363a; margin-bottom: 2px;">About Me</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Background & details</div>
+        </div>
+      </div>
+
+      <!-- Protected Tile (Locked state) -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #d9d9d9; border-radius: 6px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; position: relative; transition: all 0.2s;"
+           onmouseover="this.style.borderColor='#0a6ed1'; this.style.boxShadow='0 4px 12px rgba(10,110,209,0.1)';" 
+           onmouseout="this.style.borderColor='#d9d9d9'; this.style.boxShadow='none';">
+        <span style="position: absolute; top: 12px; right: 12px; font-size: 11px; color: #e9730c; font-weight: bold; background: #fef7f1; padding: 2px 6px; border-radius: 4px; border: 1px solid #ffe082;">🔒 Lock</span>
+        <div style="width: 36px; height: 36px; background: #ebf5fe; border-radius: 4px; display: grid; place-items: center; color: #0a6ed1; font-size: 18px;">🚀</div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #32363a; margin-bottom: 2px;">App Showcase</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Unlock projects list</div>
+        </div>
+      </div>
+
+      <!-- Unlocked/Admin Tile -->
+      <div style="width: 150px; height: 150px; background: #f1fdf6; border: 1px solid #107e3e; border-radius: 6px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; position: relative; transition: all 0.2s;">
+        <span style="position: absolute; top: 12px; right: 12px; font-size: 11px; color: #107e3e; font-weight: bold; background: #e8f8ef; padding: 2px 6px; border-radius: 4px;">✅ Active</span>
+        <div style="width: 36px; height: 36px; background: #e8f8ef; border-radius: 4px; display: grid; place-items: center; color: #107e3e; font-size: 18px;">🔓</div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #32363a; margin-bottom: 2px;">Showcase Catalog</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Manage & view apps</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Design Token Swatches -->
+  <div class="mockup">
+    <div class="mockup-header" style="background: #e8f5f1; color: #00a982;">Fiori Theme Tokens (Tailwind + CSS variables)</div>
+    <div class="mockup-body" style="padding: 16px; font-size: 13px;">
+      
+      <strong>🎨 Theme Swatches:</strong>
+      <div style="display: flex; gap: 8px; margin: 12px 0;">
+        <div style="flex: 1; text-align: center; font-size: 11px;">
+          <div style="height: 30px; background: #0a6ed1; border-radius: 4px;"></div>
+          <span style="font-family: monospace;">#0A6ED1</span><br/>Primary (SAP Blue)
+        </div>
+        <div style="flex: 1; text-align: center; font-size: 11px;">
+          <div style="height: 30px; background: #00a982; border-radius: 4px;"></div>
+          <span style="font-family: monospace;">#00A982</span><br/>Accent (Teal)
+        </div>
+        <div style="flex: 1; text-align: center; font-size: 11px;">
+          <div style="height: 30px; background: #f5f6f7; border: 1px solid #d9d9d9; border-radius: 4px;"></div>
+          <span style="font-family: monospace;">#F5F6F7</span><br/>Page Background
+        </div>
+        <div style="flex: 1; text-align: center; font-size: 11px;">
+          <div style="height: 30px; background: #1a1d21; border-radius: 4px;"></div>
+          <span style="font-family: monospace;">#1A1D21</span><br/>Dark Mode BG
+        </div>
+      </div>
+
+      <strong>🌙 Fiori Horizon Dark Mode:</strong>
+      <ul>
+        <li>When dark mode is toggled, CSS variables transition gracefully.</li>
+        <li>Background becomes deep charcoal (<code>#1a1d21</code>), surfaces become dark gray (<code>#2d3139</code>), and borders become thin dark outlines (<code>#3a3f4a</code>).</li>
+        <li>Blue focus rings and brand teal badges glow cleanly against the dark background.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top: 24px; padding: 12px; background: #fff8e1; border: 1px solid #ffe082; border-radius: 4px; font-size: 13px;">
+  <strong>🛠️ Shadcn Customization Plan:</strong>
+  <ul>
+    <li>Standard Shadcn buttons will use custom classes like <code>bg-[#0a6ed1] hover:bg-[#0854a0] text-white</code>.</li>
+    <li>Input boxes will have <code>focus-visible:ring-[#0a6ed1]</code>.</li>
+    <li>We will use standard Lucide Icons but match the layout rules of SAP Icons (inside square bounds with custom margins).</li>
+  </ul>
+</div>

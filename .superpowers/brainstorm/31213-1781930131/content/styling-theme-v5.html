@@ -1,0 +1,74 @@
+<h2>Section 4 (v5): Hybrid Fiori CSS Design (Colorless / Monochrome Tiles)</h2>
+<p class="subtitle">Monochrome tiles with no colored backgrounds on icons/badges, focusing on clean borders and slate typography.</p>
+
+<div class="split">
+  <!-- Interactive Tile Mockups -->
+  <div class="mockup" style="border-radius: 24px;">
+    <div class="mockup-header" style="background: #ffffff; color: #1e293b; border-bottom: 1px solid #d9d9d9; border-top-left-radius: 24px; border-top-right-radius: 24px;">Launchpad Tiles (Monochrome)</div>
+    <div class="mockup-body" style="padding: 24px; background: #f5f6f7; display: flex; flex-wrap: wrap; gap: 16px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px;">
+      
+      <!-- Public Tile -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #d9d9d9; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: all 0.2s;" 
+           onmouseover="this.style.borderColor='#1e293b'; this.style.boxShadow='0 8px 24px rgba(16,24,40,0.06)';" 
+           onmouseout="this.style.borderColor='#d9d9d9'; this.style.boxShadow='none';">
+        <div style="width: 40px; height: 40px; border: 1px solid #d9d9d9; border-radius: 12px; display: grid; place-items: center; color: #1e293b; font-size: 18px;">ℹ️</div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #1e293b; margin-bottom: 2px;">About Me</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Background & details</div>
+        </div>
+      </div>
+
+      <!-- Protected Tile (Locked state) -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #d9d9d9; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; position: relative; transition: all 0.2s;"
+           onmouseover="this.style.borderColor='#1e293b'; this.style.boxShadow='0 8px 24px rgba(16,24,40,0.06)';" 
+           onmouseout="this.style.borderColor='#d9d9d9'; this.style.boxShadow='none';">
+        <span style="position: absolute; top: 12px; right: 12px; font-size: 10px; color: #1e293b; font-weight: bold; border: 1px solid #d9d9d9; padding: 2px 8px; border-radius: 8px; background: #ffffff;">🔒 Lock</span>
+        <div style="width: 40px; height: 40px; border: 1px solid #d9d9d9; border-radius: 12px; display: grid; place-items: center; color: #1e293b; font-size: 18px;">🚀</div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #1e293b; margin-bottom: 2px;">App Showcase</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Unlock projects list</div>
+        </div>
+      </div>
+
+      <!-- Unlocked/Admin Tile -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #1e293b; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; position: relative; transition: all 0.2s;"
+           onmouseover="this.style.boxShadow='0 8px 24px rgba(16,24,40,0.06)';" 
+           onmouseout="this.style.boxShadow='none';">
+        <span style="position: absolute; top: 12px; right: 12px; font-size: 10px; color: #107e3e; font-weight: bold; border: 1px solid #107e3e; padding: 2px 8px; border-radius: 8px;">✓ Active</span>
+        <div style="width: 40px; height: 40px; border: 1px solid #1e293b; border-radius: 12px; display: grid; place-items: center; color: #1e293b; font-size: 18px;">🔓</div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #1e293b; margin-bottom: 2px;">Showcase Catalog</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Manage & view apps</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Design Token Swatches -->
+  <div class="mockup" style="border-radius: 24px;">
+    <div class="mockup-header" style="background: #ffffff; color: #1e293b; border-bottom: 1px solid #d9d9d9; border-top-left-radius: 24px; border-top-right-radius: 24px;">Monochrome Color Swatches</div>
+    <div class="mockup-body" style="padding: 16px; font-size: 13px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px;">
+      
+      <strong>🎨 Neutral Swatches:</strong>
+      <div style="display: flex; gap: 8px; margin: 12px 0;">
+        <div style="flex: 1; text-align: center; font-size: 11px;">
+          <div style="height: 30px; background: #1e293b; border-radius: 8px;"></div>
+          <span style="font-family: monospace;">#1E293B</span><br/>Primary text/hover
+        </div>
+        <div style="flex: 1; text-align: center; font-size: 11px;">
+          <div style="height: 30px; background: #6a6d70; border-radius: 8px;"></div>
+          <span style="font-family: monospace;">#6A6D70</span><br/>Secondary text
+        </div>
+        <div style="flex: 1; text-align: center; font-size: 11px;">
+          <div style="height: 30px; background: #ffffff; border: 1px solid #d9d9d9; border-radius: 8px;"></div>
+          <span style="font-family: monospace;">#FFFFFF</span><br/>Tile Background
+        </div>
+      </div>
+
+      <div style="background: #e8f5f1; border: 1px solid #b3d4ef; padding: 8px 12px; border-radius: 8px; color: #00a982; font-weight: bold; margin-top: 12px;">
+        ✓ Colored background panels (like light blue/light green) are removed. Everything is styled in clean grays/whites/slates.
+      </div>
+    </div>
+  </div>
+</div>

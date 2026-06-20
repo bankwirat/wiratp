@@ -1,0 +1,70 @@
+<h2>Section 1: Portfolio Homepage & App Showcase Flow</h2>
+<p class="subtitle">Select the page flow option that you prefer for your portfolio.</p>
+
+<div class="options">
+  <div class="option" data-choice="integrated" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Single Page with Embedded Launchpad Grid</h3>
+      <p>A single long-scrolling portfolio page. The "Projects / Applications" section is rendered as a clean SAP Fiori-style Launchpad (a grid of generic tiles). Clicking the "App Showcase" tile pops up a Fiori modal for quick Login/Registration, which immediately reveals the projects catalog on the same page.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="tabbed" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Fiori Shell Layout with Tabbed Navigation</h3>
+      <p>The entire portfolio runs inside a Fiori Shell structure with a top ShellBar and sidebar navigation. One of the side navigation items is the "App Showcase" (with a lock icon). Clicking it prompts login and updates the main workspace, keeping everything looking like an enterprise SAP Portal application.</p>
+    </div>
+  </div>
+</div>
+
+<div class="mockup" style="margin-top: 24px;">
+  <div class="mockup-header">Wireframe Preview: Single Page with Embedded Launchpad (Option A)</div>
+  <div class="mockup-body" style="background: #f4f5f6; padding: 20px;">
+    <!-- Public Header -->
+    <div style="background: #ffffff; border: 1px solid #d9d9d9; padding: 8px 16px; margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center; border-radius: 4px;">
+      <strong style="color: #00a982;">Bank Wirat Portfolio</strong>
+      <div style="font-size: 12px; color: #6a6d70;">Home | About | Skills | Showcase</div>
+    </div>
+    
+    <!-- Hero / Profile -->
+    <div style="background: #ffffff; border: 1px solid #d9d9d9; padding: 20px; text-align: center; margin-bottom: 15px; border-radius: 4px;">
+      <div style="width: 60px; height: 60px; border-radius: 50%; background: #ebf5fe; color: #0a6ed1; display: grid; place-items: center; font-size: 20px; font-weight: bold; margin: 0 auto 10px;">BW</div>
+      <h3 style="margin: 0; font-size: 18px;">Bank Wirat (wiratp)</h3>
+      <p style="margin: 5px 0 0; font-size: 13px; color: #6a6d70;">Senior Fullstack Engineer | Specialized in Enterprise App Portals</p>
+    </div>
+
+    <!-- Launchpad Group -->
+    <div style="margin-top: 20px;">
+      <div style="font-size: 14px; font-weight: bold; color: #32363a; margin-bottom: 10px;">App Showcase Portal</div>
+      
+      <!-- Launchpad Grid -->
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
+        
+        <!-- Tile 1 -->
+        <div style="background: #ffffff; border: 1px solid #d9d9d9; padding: 12px; border-radius: 4px; display: flex; flex-direction: column; min-height: 100px;">
+          <div style="font-size: 16px; color: #0a6ed1; margin-bottom: 8px;">ℹ️</div>
+          <div style="font-size: 12px; font-weight: bold; color: #32363a;">About My Work</div>
+          <div style="font-size: 10px; color: #6a6d70;">Background & experience overview</div>
+        </div>
+
+        <!-- Tile 2 -->
+        <div style="background: #ffffff; border: 1px solid #d9d9d9; padding: 12px; border-radius: 4px; display: flex; flex-direction: column; min-height: 100px;">
+          <div style="font-size: 16px; color: #0a6ed1; margin-bottom: 8px;">🛠️</div>
+          <div style="font-size: 12px; font-weight: bold; color: #32363a;">Skills & Stack</div>
+          <div style="font-size: 10px; color: #6a6d70;">Interactive list of technologies</div>
+        </div>
+
+        <!-- Tile 3 (Protected) -->
+        <div style="background: #ebf5fe; border: 1px solid #0a6ed1; padding: 12px; border-radius: 4px; display: flex; flex-direction: column; min-height: 100px; position: relative;">
+          <div style="position: absolute; top: 8px; right: 8px; font-size: 10px; color: #e9730c; font-weight: bold;">🔒 Protected</div>
+          <div style="font-size: 16px; color: #0a6ed1; margin-bottom: 8px;">🚀</div>
+          <div style="font-size: 12px; font-weight: bold; color: #32363a;">App Showcase</div>
+          <div style="font-size: 10px; color: #6a6d70;">Register/Login to view live demo catalog</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>

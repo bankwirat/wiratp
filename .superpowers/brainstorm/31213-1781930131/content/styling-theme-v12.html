@@ -1,0 +1,64 @@
+<h2>Section 4 (v12): Hybrid Fiori CSS Design (No Hover Effect on Locked Tile)</h2>
+<p class="subtitle">The locked tile is now completely static on hover (no opacity change, no border-color highlight, no lift, no shadow).</p>
+
+<div class="split">
+  <!-- Interactive Tile Mockups -->
+  <div class="mockup" style="border-radius: 24px;">
+    <div class="mockup-header" style="background: #ffffff; color: #1e293b; border-bottom: 1px solid #d9d9d9; border-top-left-radius: 24px; border-top-right-radius: 24px;">Launchpad Tiles (No Hover Response on Lock)</div>
+    <div class="mockup-body" style="padding: 24px; background: #f5f6f7; display: flex; flex-wrap: wrap; gap: 16px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px;">
+      
+      <!-- Public Tile (About Me) -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #d9d9d9; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: all 0.2s;" 
+           onmouseover="this.style.borderColor='#1e293b'; this.style.boxShadow='0 8px 24px rgba(16,24,40,0.06)';" 
+           onmouseout="this.style.borderColor='#d9d9d9'; this.style.boxShadow='none';">
+        <div style="color: #1e293b; display: flex; align-items: center;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        </div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #1e293b; margin-bottom: 2px;">About Me</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Background & details</div>
+        </div>
+      </div>
+
+      <!-- Protected Tile (Locked State - Completely static on hover) -->
+      <div style="width: 150px; height: 150px; background: #f5f5f5; border: 1px solid #e5e5e5; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; position: relative; opacity: 0.65;">
+        <!-- Text Lock Badge -->
+        <span style="position: absolute; top: 12px; right: 12px; font-size: 10px; color: #6a6d70; font-weight: bold; border: 1px solid #d9d9d9; padding: 2px 8px; border-radius: 8px; background: #ffffff;">Lock</span>
+        <div style="color: #6a6d70; display: flex; align-items: center;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+        </div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #6a6d70; margin-bottom: 2px;">App Showcase</div>
+          <div style="font-size: 11px; color: #8e9194; line-height: 1.2;">Unlock projects list</div>
+        </div>
+      </div>
+
+      <!-- Unlocked/Admin Tile -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #1e293b; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; position: relative; transition: all 0.2s;"
+           onmouseover="this.style.boxShadow='0 8px 24px rgba(16,24,40,0.06)';" 
+           onmouseout="this.style.boxShadow='none';">
+        <!-- Text Badge -->
+        <span style="position: absolute; top: 12px; right: 12px; font-size: 10px; color: #107e3e; font-weight: bold; border: 1px solid #107e3e; padding: 2px 8px; border-radius: 8px; background: #f1fdf6;">Active</span>
+        <div style="color: #1e293b; display: flex; align-items: center;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+        </div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #1e293b; margin-bottom: 2px;">Showcase Catalog</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Manage & view apps</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Styling Rules -->
+  <div class="mockup" style="border-radius: 24px;">
+    <div class="mockup-header" style="background: #ffffff; color: #1e293b; border-bottom: 1px solid #d9d9d9; border-top-left-radius: 24px; border-top-right-radius: 24px;">Hover Behavior rules</div>
+    <div class="mockup-body" style="padding: 16px; font-size: 13px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px;">
+      <ul>
+        <li><strong>No Hover Response on Locked Tile</strong>: Mouse hover doesn't trigger any style transitions (no border change, no scale, no shadow, no opacity rise).</li>
+        <li><strong>Still Clickable</strong>: Click events are registered, and prompt the login dialog to unlock the tile.</li>
+      </ul>
+    </div>
+  </div>
+</div>

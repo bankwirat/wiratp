@@ -1,0 +1,18 @@
+{"type":"server-started","port":53014,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:53014/?key=ceadf6e247ab67873e0341423679f0b1147ad2ad0ec4e83fd23938e1f3dd6f18","screen_dir":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content","state_dir":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/state","idle_timeout_ms":14400000}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/layout-comparison.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/data-model.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/data-model-v2.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/auth-flow.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v2.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v3.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v4.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v5.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v6.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v7.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v8.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v9.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v10.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v11.html"}
+{"type":"screen-added","file":"/Users/bankwirat/Projects/wiratp/.superpowers/brainstorm/31213-1781930131/content/styling-theme-v12.html"}
+{"type":"server-stopped","reason":"owner process exited"}

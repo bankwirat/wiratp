@@ -1,0 +1,74 @@
+<h2>Section 4 (v7): Hybrid Fiori CSS Design (Borderless Icons)</h2>
+<p class="subtitle">Monochrome tiles with borderless vector icons directly on the tile surface for a more minimal layout.</p>
+
+<div class="split">
+  <!-- Interactive Tile Mockups -->
+  <div class="mockup" style="border-radius: 24px;">
+    <div class="mockup-header" style="background: #ffffff; color: #1e293b; border-bottom: 1px solid #d9d9d9; border-top-left-radius: 24px; border-top-right-radius: 24px;">Launchpad Tiles (Borderless Icons)</div>
+    <div class="mockup-body" style="padding: 24px; background: #f5f6f7; display: flex; flex-wrap: wrap; gap: 16px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px;">
+      
+      <!-- Public Tile (About Me) -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #d9d9d9; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: all 0.2s;" 
+           onmouseover="this.style.borderColor='#1e293b'; this.style.boxShadow='0 8px 24px rgba(16,24,40,0.06)';" 
+           onmouseout="this.style.borderColor='#d9d9d9'; this.style.boxShadow='none';">
+        <div style="color: #1e293b; display: flex; align-items: center; justify-content: flex-start;">
+          <!-- SVG Info Icon (No background/border container) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        </div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #1e293b; margin-bottom: 2px;">About Me</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Background & details</div>
+        </div>
+      </div>
+
+      <!-- Protected Tile (Locked state) -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #d9d9d9; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; position: relative; transition: all 0.2s;"
+           onmouseover="this.style.borderColor='#1e293b'; this.style.boxShadow='0 8px 24px rgba(16,24,40,0.06)';" 
+           onmouseout="this.style.borderColor='#d9d9d9'; this.style.boxShadow='none';">
+        <span style="position: absolute; top: 12px; right: 12px; font-size: 10px; color: #6a6d70; font-weight: bold; border: 1px solid #d9d9d9; padding: 2px 8px; border-radius: 8px; background: #ffffff; display: flex; align-items: center; gap: 4px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Lock
+        </span>
+        <div style="color: #1e293b; display: flex; align-items: center; justify-content: flex-start;">
+          <!-- SVG Rocket / App Grid Icon (No border container) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+        </div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #1e293b; margin-bottom: 2px;">App Showcase</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Unlock projects list</div>
+        </div>
+      </div>
+
+      <!-- Unlocked/Admin Tile -->
+      <div style="width: 150px; height: 150px; background: #ffffff; border: 1px solid #1e293b; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; position: relative; transition: all 0.2s;"
+           onmouseover="this.style.boxShadow='0 8px 24px rgba(16,24,40,0.06)';" 
+           onmouseout="this.style.boxShadow='none';">
+        <span style="position: absolute; top: 12px; right: 12px; font-size: 10px; color: #107e3e; font-weight: bold; border: 1px solid #107e3e; padding: 2px 8px; border-radius: 8px; display: flex; align-items: center; gap: 4px; background: #f1fdf6;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Active
+        </span>
+        <div style="color: #1e293b; display: flex; align-items: center; justify-content: flex-start;">
+          <!-- SVG Unlock/Open Folder Icon (No border container) -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+        </div>
+        <div>
+          <div style="font-size: 13px; font-weight: bold; color: #1e293b; margin-bottom: 2px;">Showcase Catalog</div>
+          <div style="font-size: 11px; color: #6a6d70; line-height: 1.2;">Manage & view apps</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Styling Rules -->
+  <div class="mockup" style="border-radius: 24px;">
+    <div class="mockup-header" style="background: #ffffff; color: #1e293b; border-bottom: 1px solid #d9d9d9; border-top-left-radius: 24px; border-top-right-radius: 24px;">Clean Vector Style</div>
+    <div class="mockup-body" style="padding: 16px; font-size: 13px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px;">
+      <ul>
+        <li><strong>No icon background box</strong>: The SVG renders directly on the white card.</li>
+        <li><strong>Slightly larger icons</strong>: Increased visual size to <code>22px</code> (Lucide default is 24px, we'll scale it to 22px or 24px) for readability without the bounding box.</li>
+        <li><strong>Increased padding</strong>: Padding changed to a full <code>20px</code> inside the tile for breathing room.</li>
+      </ul>
+    </div>
+  </div>
+</div>
