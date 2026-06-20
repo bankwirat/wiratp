@@ -1,3 +1,6 @@
+/**
+ * @vitest-environment node
+ */
 import { expect, test } from 'vitest';
 import { db } from '@/db';
 import { users } from '@/db/schema';
