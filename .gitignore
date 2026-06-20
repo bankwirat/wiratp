@@ -6,9 +6,6 @@ node_modules/
 *.db-journal
 .env*.local
 drizzle/
-drizzle.config.ts
-vitest.config.ts
-tests/
 temp-home/
 temp-config/
 temp-scaffold/
