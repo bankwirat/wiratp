@@ -1,0 +1,11 @@
+.worktrees/
+worktrees/
+node_modules/
+.next/
+*.db
+*.db-journal
+.env*.local
+drizzle/
+drizzle.config.ts
+vitest.config.ts
+tests/
